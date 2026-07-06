@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hashim Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background"></div>
+
+    <main class="dashboard">
+
+        <!-- HEADER -->
+
+        <header>
+
+            <div class="welcome">
+
+                <h2 id="greeting">
+                    Good Morning, Hashim 👋
+                </h2>
+
+                <span id="quote">
+                    Stay Consistent. Success follows.
+                </span>
+
+            </div>
+
+            <div class="top-right">
+
+                <div class="weather">
+
+                    <i class="fa-solid fa-cloud-sun"></i>
+
+                    <span id="weather">
+                        31°C Karachi
+                    </span>
+
+                </div>
+
+                <a href="https://mail.google.com" target="_blank" class="gmail">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    Gmail
+
+                </a>
+
+            </div>
+
+        </header>
+
+        <!-- CLOCK -->
+
+        <section class="clock">
+
+            <h1 id="time">
+                12:00:00
+            </h1>
+
+            <p id="date">
+                Monday, July 6 2026
+            </p>
+
+        </section>
+
+        <!-- SEARCH -->
+
+        <section class="search">
+
+            <form action="https://www.google.com/search" method="GET">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input type="text"
+                    name="q"
+                    placeholder="Search Google..."
+                    autocomplete="off">
+
+            </form>
+
+        </section>
+
+        <!-- SHORTCUTS -->
+
+        <section class="shortcuts">
+
+            <div class="title">
+
+                <h3>Quick Shortcuts</h3>
+
+            </div>
+
+            <div class="grid">
+
+                <a href="https://chat.openai.com" target="_blank" class="card">
+
+                    <i class="fa-solid fa-robot"></i>
+
+                    <span>ChatGPT</span>
+
+                </a>
+
+                <a href="https://drive.google.com" target="_blank" class="card">
+
+                    <i class="fa-brands fa-google-drive"></i>
+
+                    <span>Drive</span>
+
+                </a>
+
+                <a href="https://github.com" target="_blank" class="card">
+
+                    <i class="fa-brands fa-github"></i>
+
+                    <span>GitHub</span>
+
+                </a>
+
+                <a href="https://linkedin.com" target="_blank" class="card">
+
+                    <i class="fa-brands fa-linkedin"></i>
+
+                    <span>LinkedIn</span>
+
+                </a>
+
+                <a href="https://docs.google.com/spreadsheets" target="_blank" class="card">
+
+                    <i class="fa-solid fa-table"></i>
+
+                    <span>Sheets</span>
+
+                </a>
+
+                <a href="https://charlietest.axonsolution.com/" class="card">
+
+                    <i class="fa-solid fa-laptop-code"></i>
+
+                    <span>Software</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- WIDGETS -->
+
+        <section class="widgets">
+
+            <!-- NOTES -->
+
+            <div class="panel">
+
+                <div class="panel-title">
+
+                    <i class="fa-solid fa-note-sticky"></i>
+
+                    <span>Notes</span>
+
+                </div>
+
+                <textarea
+                    id="notes"
+                    placeholder="Write something..."></textarea>
+
+            </div>
+
+            <!-- TODO -->
+
+            <div class="panel">
+
+                <div class="panel-title">
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                    <span>Todo</span>
+
+                </div>
+
+                <div class="todo-input">
+
+                    <input
+                        id="todoInput"
+                        type="text"
+                        placeholder="New Task">
+
+                    <button id="addTodo">
+
+                        Add
+
+                    </button>
+
+                </div>
+
+                <ul id="todoList"></ul>
+
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+
+        <footer>
+
+            <div class="status">
+
+                <span>
+
+                    <i class="fa-solid fa-battery-three-quarters"></i>
+
+                    <span id="battery">
+                        100%
+                    </span>
+
+                </span>
+
+                <span>
+
+                    <i class="fa-solid fa-wifi"></i>
+
+                    <span id="internet">
+
+                        Online
+
+                    </span>
+
+                </span>
+
+            </div>
+
+            <div>
+
+                Made with ❤️ by Hashim Toberiya
+
+            </div>
+
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
