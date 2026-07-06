@@ -101,6 +101,6 @@ This project is licensed under the MIT License.
 
 ## 👨‍💻 Author
 
-**Hashim**
+**Hashim Toberiya**
 
 If you like this project, don't forget to ⭐ the repository.
